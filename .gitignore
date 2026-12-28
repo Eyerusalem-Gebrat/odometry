@@ -1,0 +1,21 @@
+# ROS bag files (large binary data — do not commit)
+*.bag
+*.db3
+*.db3-journal
+*.db3-wal
+*.db3-shm
+*.mcap
+park_ros2/
+metadata.yaml.bak
+
+# Python virtual environments and caches
+odom-venv/
+*venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp

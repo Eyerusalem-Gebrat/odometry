@@ -1,0 +1,27 @@
+# RKO-LIO configuration for Leg-KILO "park" sequence (Unitree Go1 + Velodyne VLP-16)
+# Only parameters differing from ros_default.yaml / launch defaults are set here.
+
+# Topics and frames (verified from park.bag headers; bag has no /tf or /tf_static)
+imu_topic: /imu_raw
+lidar_topic: /points_raw
+imu_frame: imu_link
+lidar_frame: velodyne
+base_frame: velodyne
+
+# Extrinsics (base_frame = velodyne LiDAR frame; matches installed rko_lio/config/leg_kilo.yaml)
+# Note discrepancy across sources (all with identity rotation [0, 0, 0, 1]):
+#   - rko_lio/config/leg_kilo.yaml:                       imu2base = [0.05, 0.0, -0.12]
+#   - legkilo-dataset/kalman_go1/config/go1.yaml:         extrinsicTrans = [0.05, 0.0, -0.09]
+#   - Leg-KILO/legkilo/config/legkilo_go1_velodyne.yaml:  extrinsic_T = [0.0, 0.0, 0.20] (T_I_L)
+extrinsic_imu2base_quat_xyzw_xyz: [0.0, 0.0, 0.0, 1.0, 0.05, 0.0, -0.12]
+extrinsic_lidar2base_quat_xyzw_xyz: [0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+
+# Algorithm overrides (matches installed rko_lio/config/leg_kilo.yaml)
+double_downsample: false
+initialization_phase: true
+lidar_timestamps:
+  force_relative: true
+
+# Visualization / output for main run
+publish_local_map: true
+publish_deskewed_scan: true

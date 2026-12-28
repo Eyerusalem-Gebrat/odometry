@@ -1,0 +1,14 @@
+RPE w.r.t. translation part (m)
+for delta = 10.0 (m) using consecutive pairs
+(with SE(3) Umeyama alignment)
+
+       max	0.304617
+      mean	0.132912
+    median	0.123876
+       min	0.046648
+      rmse	0.147759
+       sse	1.004309
+       std	0.064555
+
+Plot saved to /home/salem/odometry/results/eval_20261228_090640/rpe_10m_voxel_1.0_raw.png
+Plot saved to /home/salem/odometry/results/eval_20261228_090640/rpe_10m_voxel_1.0_map.png

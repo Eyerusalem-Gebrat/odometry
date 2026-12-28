@@ -1,0 +1,13 @@
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	0.409271
+      mean	0.172723
+    median	0.173944
+       min	0.014784
+      rmse	0.184768
+       sse	135.362438
+       std	0.065621
+
+Plot saved to /home/salem/odometry/results/eval_20261228_090640/ape_voxel_0.5_raw.png
+Plot saved to /home/salem/odometry/results/eval_20261228_090640/ape_voxel_0.5_map.png
